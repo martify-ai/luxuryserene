@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Our Services - Serenity Spa & Wellness</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="./css/services.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">Serenity<span>.</span></a>
+            </div>
+            <div class="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="blog.html">Wellness</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="booking.html" class="book-now-btn">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header services-header">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1 class="animate-fade-in">Our Services</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <span>Services</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Introduction -->
+    <section class="services-intro section-padding">
+        <div class="container">
+            <div class="section-header reveal-on-scroll">
+                <h2>Wellness Offerings</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="intro-content reveal-on-scroll">
+                <p>
+                    At Serenity Spa & Wellness, we offer a carefully curated selection of treatments designed to restore balance, promote healing, and enhance your overall wellbeing. Each service is personalized to address your unique needs and goals, delivered by our expert
+                    practitioners in a tranquil setting that nurtures deep relaxation.
+                </p>
+                <p>
+                    Browse our complete menu of services below, or contact us for a personalized recommendation based on your specific wellness objectives.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Categories Tabs -->
+    <section class="service-tabs section-padding bg-light">
+        <div class="container">
+            <div class="tabs-container reveal-on-scroll">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="massage">Massage Therapy</button>
+                    <button class="tab-btn" data-tab="facial">Facial Treatments</button>
+                    <button class="tab-btn" data-tab="body">Body Treatments</button>
+                    <button class="tab-btn" data-tab="specialty">Specialty Therapies</button>
+                </div>
+                <div class="tabs-content">
+                    <!-- Massage Therapy Tab -->
+                    <div class="tab-panel active" id="massage">
+                        <div class="service-list">
+                            <div class="service-item reveal-on-scroll">
+                                <div class="service-image">
+                                    <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Swedish Massage">
+                                </div>
+                                <div class="service-details">
+                                    <h3>Swedish Massage</h3>
+                                    <div class="service-meta">
+                                        <span class="duration"><i class="far fa-clock"></i> 60 / 90 mins</span>
+                                        <span class="price">$95 / $135</span>
+                                    </div>
+                                    <p>Our classic relaxation massage uses long, flowing strokes to reduce tension, improve circulation, and induce a sense of calm. Perfect for first-time massage clients or those seeking gentle stress relief.</p>
+                                    <div class="service-actions">
+                                        <a href="booking.html" class="btn btn-secondary">Book Now</a>
+                                        <button class="btn-text toggle-faq">View FAQs <i class="fas fa-chevron-down"></i></button>
+                                    </div>
+                                    <div class="service-faq">
+                                        <div class="faq-item">
+                                            <h4>What should I expect during a Swedish massage?</h4>
+                                            <p>Your therapist will use a combination of long, flowing strokes, kneading, and circular movements on the more superficial layers of muscle. The pressure can be adjusted to your preference.</p>
+                                        </div>
+                                        <div class="faq-item">
+                                            <h4>Is this massage suitable for everyone?</h4>
+                                            <p>Swedish massage is our most gentle technique and is suitable for most people. If you have specific health concerns, please consult with us before booking.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="service-item reveal-on-scroll">
+                                <div class="service-image">
+                                    <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Deep Tissue Massage">
+                                </div>
+                                <div class="service-details">
+                                    <h3>Deep Tissue Massage</h3>
+                                    <div class="service-meta">
+                                        <span class="duration"><i class="far fa-clock"></i> 60 / 90 mins</span>
+                                        <span class="price">$110 / $155</span>
+                                    </div>
+                                    <p>Targeting the deeper layers of muscle and connective tissue, this therapeutic massage releases chronic tension patterns using firm pressure and slow strokes. Ideal for addressing specific pain issues and muscle tightness.</p>
+                                    <div class="service-actions">
+                                        <a href="booking.html" class="btn btn-secondary">Book Now</a>
+                                        <button class="btn-text toggle-faq">View FAQs <i class="fas fa-chevron-down"></i></button>
+                                    </div>
+                                    <div class="service-faq">
+                                        <div class="faq-item">
+                                            <h4>Is deep tissue massage painful?</h4>
+                                            <p>Deep tissue massage works on deeper muscle layers and may cause some discomfort, but it should never be painful. Your therapist will check in regularly about pressure and comfort levels.</p>
+                                        </div>
+                                        <div class="faq-item">
+                                            <h4>How will I feel after a deep tissue massage?</h4>
+                                            <p>You may experience some muscle soreness for 24-48 hours, similar to after a workout. Staying hydrated and taking a warm bath can help minimize this effect.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="service-item reveal-on-scroll">
+                                <div class="service-image">
+                                    <img src="/images/Relaxation.jpg" alt="Hot Stone Massage">
+                                </div>
+                                <div class="service-details">
+                                    <h3>Hot Stone Massage</h3>
+                                    <div class="service-meta">
+                                        <span class="duration"><i class="far fa-clock"></i> 75 / 90 mins</span>
+                                        <span class="price">$125 / $165</span>
+                                    </div>
+                                    <p>Smooth, heated basalt stones are placed on key points of the body and used as massage tools. The warmth penetrates deeply into muscles to release tension and promote profound relaxation.</p>
+                                    <div class="service-actions">
+                                        <a href="booking.html" class="btn btn-secondary">Book Now</a>
+                                        <button class="btn-text toggle-faq">View FAQs <i class="fas fa-chevron-down"></i></button>
+                                    </div>
+                                    <div class="service-faq">
+                                        <div class="faq-item">
+                                            <h4>How hot are the stones?</h4>
+                                            <p>The stones are heated to approximately 130-145°F (54-63°C), which feels comfortably warm on the skin. The therapist will always check that the temperature is comfortable for you.</p>
+                                        </div>
+                                        <div class="faq-item">
+                                            <h4>Who should avoid hot stone massage?</h4>
+                                            <p>This treatment is not recommended for people with high blood pressure, diabetes, or cardiovascular conditions, or for those who are pregnant or have sunburned skin.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="service-item reveal-on-scroll">
+                                <div class="service-image">
+                                    <img src="https://images.unsplash.com/photo-1591343395082-e120087004b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Couples Massage">
+                                </div>
+                                <div class="service-details">
+                                    <h3>Couples Massage</h3>
+                                    <div class="service-meta">
+                                        <span class="duration"><i class="far fa-clock"></i> 60 / 90 mins</span>
+                                        <span class="price">$210 / $290</span>
+                                    </div>
+                                    <p>Share the massage experience with a partner, friend, or family member in our specially designed couples suite. Each person receives a personalized massage while enjoying the connection of a shared experience.</p>
+                                    <div class="service-actions">
+                                        <a href="booking.html" class="btn btn-secondary">Book Now</a>
+                                        <button class="btn-text toggle-faq">View FAQs <i class="fas fa-chevron-down"></i></button>
+                                    </div>
+                                    <div class="service-faq">
+                                        <div class="faq-item">
+                                            <h4>Can we choose different massage styles?</h4>
+                                            <p>Yes! Each person can select their preferred massage technique and communicate individual preferences to their therapist.</p>
+                                        </div>
+                                        <div class="faq-item">
+                                            <h4>What makes this different from booking two separate massages?</h4>
+                                            <p>Our couples suite is designed for a shared experience, with treatments occurring simultaneously in a serene, intimate setting. Many couples find this enhances their connection and the overall relaxation experience.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Facial Treatments Tab -->
+                    <div class="tab-panel" id="facial">
+                        <div class="service-list">
+                            <div class="service-item reveal-on-scroll">
+                                <div class="service-image">
+                                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Signature Facial">
+                                </div>
+                                <div class="service-details">
+                                    <h3>Signature Organic Facial</h3>
+                                    <div class="service-meta">
+                                        <span class="duration"><i class="far fa-clock"></i> 60 mins</span>
+                                        <span class="price">$105</span>
+                                    </div>
+                                    <p>Our holistic facial uses premium organic products customized to your skin type and concerns. Includes cleansing, exfoliation, mask, and facial massage to restore radiance and promote a healthy complexion.</p>
+                                    <div class="service-actions">
+                                        <a href="booking.html" class="btn btn-secondary">Book Now</a>
+                                        <button class="btn-text toggle-faq">View FAQs <i class="fas fa-chevron-down"></i></button>
+                                    </div>
+                                    <div class="service-faq">
+                                        <div class="faq-item">
+                                            <h4>How is my skin analyzed?</h4>
+                                            <p>Your esthetician will perform a detailed skin analysis under specialized lighting to identify your skin type and specific concerns before customizing your treatment.</p>
+                                        </div>
+                                        <div class="faq-item">
+                                            <h4>How often should I get a facial?</h4>
+                                            <p>For optimal results, we recommend a professional facial every 4-6 weeks, which aligns with your skin's natural regeneration cycle.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="service-item reveal-on-scroll">
+                                <div class="service-image">
+                                    <img src="/images/AntiAging.jpg" alt="Anti-Aging Facial">
+                                </div>
+                                <div class="service-details">
+                                    <h3>Advanced Anti-Aging Facial</h3>
+                                    <div class="service-meta">
+                                        <span class="duration"><i class="far fa-clock"></i> 75 mins</span>
+                                        <span class="price">$145</span>
+                                    </div>
+                                    <p>This results-oriented treatment uses potent antioxidants, peptides, and botanical extracts to visibly reduce fine lines and improve skin elasticity. Includes specialized massage techniques to lift and sculpt facial
+                                        contours.</p>
+                                    <div class="service-actions">
+                                        <a href="booking.html" class="btn btn-secondary">Book Now</a>
+                                        <button class="btn-text toggle-faq">View FAQs <i class="fas fa-chevron-down"></i></button>
+                                    </div>
+                                    <div class="service-faq">
+                                        <div class="faq-item">
+                                            <h4>At what age should I start anti-aging treatments?</h4>
+                                            <p>Prevention is key—many clients begin in their late 20s or early 30s, but these treatments provide benefits at any age by improving skin health and appearance.</p>
+                                        </div>
+                                        <div class="faq-item">
+                                            <h4>Will I see immediate results?</h4>
+                                            <p>Yes, most clients notice improved skin tone, hydration, and a visible "lifted" appearance immediately after treatment. For maximum benefits, a series of treatments is recommended.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Body Treatments Tab -->
+                    <div class="tab-panel" id="body">
+                        <div class="service-list">
+                            <div class="service-item reveal-on-scroll">
+                                <div class="service-image">
+                                    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Body Scrub">
+                                </div>
+                                <div class="service-details">
+                                    <h3>Organic Body Scrub</h3>
+                                    <div class="service-meta">
+                                        <span class="duration"><i class="far fa-clock"></i> 45 mins</span>
+                                        <span class="price">$95</span>
+                                    </div>
+                                    <p>This full-body exfoliation treatment removes dead skin cells and stimulates circulation using organic sugar or salt blends infused with essential oils. Followed by a hydrating application of body butter for silky-smooth
+                                        skin.</p>
+                                    <div class="service-actions">
+                                        <a href="booking.html" class="btn btn-secondary">Book Now</a>
+                                        <button class="btn-text toggle-faq">View FAQs <i class="fas fa-chevron-down"></i></button>
+                                    </div>
+                                    <div class="service-faq">
+                                        <div class="faq-item">
+                                            <h4>How should I prepare for a body scrub?</h4>
+                                            <p>For best results, avoid shaving or waxing 24 hours before your treatment. Arrive hydrated and avoid heavy meals right before your appointment.</p>
+                                        </div>
+                                        <div class="faq-item">
+                                            <h4>How often should I get a body scrub?</h4>
+                                            <p>We recommend professional body scrubs every 2-4 weeks, depending on your skin type and lifestyle factors.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="service-item reveal-on-scroll">
+                                <div class="service-image">
+                                    <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Body Wrap">
+                                </div>
+                                <div class="service-details">
+                                    <h3>Detoxifying Seaweed Wrap</h3>
+                                    <div class="service-meta">
+                                        <span class="duration"><i class="far fa-clock"></i> 60 mins</span>
+                                        <span class="price">$120</span>
+                                    </div>
+                                    <p>This purifying treatment begins with dry brushing to stimulate lymphatic flow, followed by a mineral-rich seaweed application. While cocooned in a warm wrap, enjoy a scalp massage. Completes with a moisturizing application.</p>
+                                    <div class="service-actions">
+                                        <a href="booking.html" class="btn btn-secondary">Book Now</a>
+                                        <button class="btn-text toggle-faq">View FAQs <i class="fas fa-chevron-down"></i></button>
+                                    </div>
+                                    <div class="service-faq">
+                                        <div class="faq-item">
+                                            <h4>What are the benefits of a seaweed wrap?</h4>
+                                            <p>Seaweed is rich in minerals and helps draw out impurities while providing essential nutrients to the skin. Benefits include improved skin texture, detoxification, and temporary reduction in water retention.</p>
+                                        </div>
+                                        <div class="faq-item">
+                                            <h4>Will this help with weight loss?</h4>
+                                            <p>While not a weight loss treatment, the wrap may create a temporary slimming effect through fluid reduction. For best results, combine with a healthy lifestyle and regular exercise.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Specialty Therapies Tab -->
+                    <div class="tab-panel" id="specialty">
+                        <div class="service-list">
+                            <div class="service-item reveal-on-scroll">
+                                <div class="service-image">
+                                    <img src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Aromatherapy">
+                                </div>
+                                <div class="service-details">
+                                    <h3>Aromatherapy Journey</h3>
+                                    <div class="service-meta">
+                                        <span class="duration"><i class="far fa-clock"></i> 75 mins</span>
+                                        <span class="price">$130</span>
+                                    </div>
+                                    <p>This sensory experience combines Swedish massage techniques with carefully selected essential oil blends to address specific wellness goals—whether relaxation, energy, mental clarity, or immune support.</p>
+                                    <div class="service-actions">
+                                        <a href="booking.html" class="btn btn-secondary">Book Now</a>
+                                        <button class="btn-text toggle-faq">View FAQs <i class="fas fa-chevron-down"></i></button>
+                                    </div>
+                                    <div class="service-faq">
+                                        <div class="faq-item">
+                                            <h4>How do you select which oils to use?</h4>
+                                            <p>During your pre-treatment consultation, we'll discuss your wellness goals and preferences to select the most beneficial essential oil blend for your needs.</p>
+                                        </div>
+                                        <div class="faq-item">
+                                            <h4>I have sensitivities to scents. Can I still receive aromatherapy?</h4>
+                                            <p>We offer mild, hypoallergenic options and can perform a patch test before your treatment. Alternatively, we can recommend non-aromatic services that provide similar benefits.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="service-item reveal-on-scroll">
+                                <div class="service-image">
+                                    <img src="/images/Reflexology.jpg" alt="Reflexology">
+                                </div>
+                                <div class="service-details">
+                                    <h3>Reflexology</h3>
+                                    <div class="service-meta">
+                                        <span class="duration"><i class="far fa-clock"></i> 45 mins</span>
+                                        <span class="price">$85</span>
+                                    </div>
+                                    <p>This therapeutic foot treatment works with pressure points that correspond to organs and systems throughout the body. Promotes overall wellness by improving energy flow, reducing stress, and supporting the body's natural
+                                        healing processes.</p>
+                                    <div class="service-actions">
+                                        <a href="booking.html" class="btn btn-secondary">Book Now</a>
+                                        <button class="btn-text toggle-faq">View FAQs <i class="fas fa-chevron-down"></i></button>
+                                    </div>
+                                    <div class="service-faq">
+                                        <div class="faq-item">
+                                            <h4>Is reflexology just a foot massage?</h4>
+                                            <p>While reflexology involves the feet, it's distinct from massage. It focuses on applying pressure to specific reflex points that correspond to various body systems, rather than manipulating soft tissue.</p>
+                                        </div>
+                                        <div class="faq-item">
+                                            <h4>What conditions can reflexology help with?</h4>
+                                            <p>Many clients report benefits for stress reduction, improved sleep, enhanced circulation, and relief from headaches and digestive issues. It's complementary to medical care, not a replacement.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gift Cards Section -->
+    <section class="gift-cards section-padding">
+        <div class="container">
+            <div class="two-column-grid">
+                <div class="column-text reveal-on-scroll">
+                    <div class="section-header">
+                        <h2>Gift Cards</h2>
+                        <div class="divider"></div>
+                    </div>
+                    <p>
+                        Share the gift of wellness with someone special. Our beautifully packaged gift cards are available for any service or dollar amount and can be purchased online or in-person.
+                    </p>
+                    <p>
+                        Perfect for birthdays, anniversaries, holidays, or simply to show you care—a Serenity gift card offers the recipient a truly memorable experience.
+                    </p>
+                    <a href="contact.html" class="btn btn-secondary">Purchase a Gift Card</a>
+                </div>
+                <div class="column-image reveal-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Spa Gift Card">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta section-padding">
+        <div class="container">
+            <div class="cta-content reveal-on-scroll">
+                <h2>Ready for Your Wellness Journey?</h2>
+                <p>Book your appointment today and experience the healing power of touch.</p>
+                <a href="booking.html" class="btn btn-primary">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Serenity<span>.</span></h2>
+                    <p>Your sanctuary for wellness and relaxation</p>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Tranquil Street, Wellness City</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="076e6961684774627562696e737e7477662964686a">[email&#160;protected]</a></p>
+                </div>
+                <div class="footer-hours">
+                    <h3>Hours</h3>
+                    <p>Monday - Friday: 9am - 8pm</p>
+                    <p>Saturday: 10am - 7pm</p>
+                    <p>Sunday: 10am - 6pm</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Serenity Spa & Wellness. All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/services.js"></script>
+</body>
+
+</html>
